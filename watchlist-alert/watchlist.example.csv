@@ -1,0 +1,5 @@
+symbol,direction,trigger,invalidate
+DEMO_COPPER,long,70000,68000
+DEMO_OIL,short,520,545
+DEMO_GOLD,long,620,600
+DEMO_SOY,short,4800,4950
